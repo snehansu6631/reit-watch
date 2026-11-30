@@ -98,3 +98,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-11-27 10:25,RIIT,NSE,118.5,0.19,-1.09,7.28,10:23,"Volume 7.3x usual for this time (387,195 vs avg 289,742/day, NSE+BSE)",2
 2026-11-27 13:15,SEITINVIT,NSE,121.3,0.29,-0.97,7.25,13:15,"Volume 7.2x usual for this time (1,000,000 vs avg 215,000/day, NSE)",2
 2026-11-27 15:25,INDUSINVIT,NSE,127.97,-2.31,1.10,4.12,15:26,Price -2.31% today (vs prev close),2
+2026-11-30 10:15,KRT,NSE,111.5,0.05,2.01,3.11,10:14,"Volume 3.1x usual for this time (822,623 vs avg 1,668,958/day, NSE+BSE)",2

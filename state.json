@@ -1,18 +1,9 @@
 {
  "daily": {
-  "INDUSINVIT|day": 127.97,
-  "INDUSINVIT|vol": 6.799560524667988,
-  "MINDSPACE|vol": 18.266252823721505,
-  "RIIT|vol": 7.276812197323188,
-  "SEITINVIT|vol": 7.246808586018813,
-  "_date": "2026-11-27"
+  "KRT|vol": 3.10822946921019,
+  "_date": "2026-11-30"
  },
- "monthly": {
-  "MINDSPACE|month": {
-   "dir": "up",
-   "ref": 500.0
-  }
- },
+ "monthly": {},
  "volume_source": {
   "ALTIUSINVIT": "ALTIUSINVIT.BO (BSE)",
   "ANANTAM": "ANANTAM-IV.NS (NSE+BSE)",
