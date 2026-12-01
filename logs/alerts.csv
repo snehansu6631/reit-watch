@@ -101,3 +101,5 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-11-30 10:15,KRT,NSE,111.5,0.05,2.01,3.11,10:14,"Volume 3.1x usual for this time (822,623 vs avg 1,668,958/day, NSE+BSE)",2
 2026-11-30 10:35,EMBASSY,NSE,424.01,-0.11,2.36,13.08,10:34,"Volume 13.1x usual for this time (1,776,458 vs avg 638,365/day, NSE+BSE)",2
 2026-11-30 15:05,NXST,NSE,159.2,-2.07,-0.29,1.82,15:05,Price -2.07% today (vs prev close),2
+2026-12-01 10:00,ANANTAM,NSE,102.67,-0.99,0.81,4.41,10:00,"Volume 4.4x usual for this time (103,432 vs avg 195,482/day, NSE+BSE)",2
+2026-12-01 10:00,VERTIS,NSE,114.0,-0.44,-1.13,4.94,09:56,"Volume 4.9x usual for this time (175,000 vs avg 320,000/day, NSE)",2
