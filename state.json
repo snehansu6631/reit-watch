@@ -3,14 +3,10 @@
   "INDUSINVIT|vol": 3.075651366445801,
   "PGINVIT|day": 100.3,
   "PGINVIT|vol": 14.748884798045628,
+  "RIIT|vol": 5.1928158315465245,
   "_date": "2026-12-02"
  },
- "monthly": {
-  "PGINVIT|month": {
-   "dir": "down",
-   "ref": 100.03
-  }
- },
+ "monthly": {},
  "volume_source": {
   "ALTIUSINVIT": "ALTIUSINVIT.BO (BSE)",
   "ANANTAM": "ANANTAM-IV.NS (NSE+BSE)",
