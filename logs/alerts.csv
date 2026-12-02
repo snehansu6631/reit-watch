@@ -107,3 +107,5 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-01 11:25,PGINVIT,NSE,102.09,-1.26,-2.97,2.53,11:25,"Volume 2.5x usual for this time (1,368,712 vs avg 1,561,950/day, NSE+BSE)",2
 2026-12-02 09:35,PGINVIT,NSE,100.3,-2.23,-4.91,7.38,09:35,Price -2.23% today (vs prev close),2
 2026-12-02 09:40,PGINVIT,NSE,100.03,-2.50,-5.17,9.36,09:40,Price -5.17% over ~1 month,2
+2026-12-02 10:00,PGINVIT,NSE,99.99,-2.53,-5.20,14.75,10:00,"Volume 14.7x usual for this time (2,862,861 vs avg 1,615,763/day, NSE+BSE)",2
+2026-12-02 10:00,INDUSINVIT,NSE,130.91,0.51,-0.61,3.08,10:00,"Volume 3.1x usual for this time (70,576 vs avg 190,376/day, NSE+BSE)",2
