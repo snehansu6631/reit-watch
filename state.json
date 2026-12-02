@@ -3,7 +3,12 @@
   "PGINVIT|day": 100.3,
   "_date": "2026-12-02"
  },
- "monthly": {},
+ "monthly": {
+  "PGINVIT|month": {
+   "dir": "down",
+   "ref": 100.03
+  }
+ },
  "volume_source": {
   "ALTIUSINVIT": "ALTIUSINVIT.BO (BSE)",
   "ANANTAM": "ANANTAM-IV.NS (NSE+BSE)",
