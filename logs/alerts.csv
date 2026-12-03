@@ -119,3 +119,5 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-03 10:00,SEITINVIT,NSE,121.46,0.13,-0.03,50.63,09:46,"Volume 50.6x usual for this time (1,000,000 vs avg 197,500/day, NSE)",2
 2026-12-03 10:05,PGINVIT,NSE,98.65,-2.11,-5.98,8.55,10:05,Price -2.11% today (vs prev close),2
 2026-12-03 10:30,PGINVIT,NSE,97.49,-3.26,-7.08,10.06,10:30,1-month move extended: -7.08% over ~1 month (-2.12% beyond last alert at ₹99.60),2
+2026-12-03 10:35,PGINVIT,NSE,95.23,-5.51,-9.24,12.07,10:35,Moved -3.47% since last alert at ₹98.65 (day change now -5.51%),2
+2026-12-03 10:35,PGINVIT,NSE,95.23,-5.51,-9.24,12.07,10:35,1-month move extended: -9.24% over ~1 month (-2.32% beyond last alert at ₹97.49),2

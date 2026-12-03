@@ -1,6 +1,6 @@
 {
  "daily": {
-  "PGINVIT|day": 98.65,
+  "PGINVIT|day": 95.23,
   "PGINVIT|vol": 7.835816223815096,
   "SEITINVIT|vol": 50.63291139240506,
   "_date": "2026-12-03"
@@ -8,7 +8,7 @@
  "monthly": {
   "PGINVIT|month": {
    "dir": "down",
-   "ref": 97.49
+   "ref": 95.23
   }
  },
  "volume_source": {
