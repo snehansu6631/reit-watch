@@ -125,3 +125,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-03 12:15,ALTIUSINVIT,BSE,172.0,-2.41,-1.15,0.22,12:00,Price -2.41% today (vs prev close),2
 2026-12-03 12:55,PGINVIT,NSE,93.2,-7.52,-11.17,14.21,12:55,Moved -2.13% since last alert at ₹95.23 (day change now -7.52%),2
 2026-12-03 12:55,PGINVIT,NSE,93.2,-7.52,-11.17,14.21,12:55,1-month move extended: -11.17% over ~1 month (-2.13% beyond last alert at ₹95.23),2
+2026-12-03 14:10,BIRET,NSE,312.82,-0.55,-2.18,16.64,14:10,"Volume 16.6x usual for this time (4,250,680 vs avg 324,009/day, NSE+BSE)",2
