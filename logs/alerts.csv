@@ -122,3 +122,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-03 10:35,PGINVIT,NSE,95.23,-5.51,-9.24,12.07,10:35,Moved -3.47% since last alert at ₹98.65 (day change now -5.51%),2
 2026-12-03 10:35,PGINVIT,NSE,95.23,-5.51,-9.24,12.07,10:35,1-month move extended: -9.24% over ~1 month (-2.32% beyond last alert at ₹97.49),2
 2026-12-03 10:55,PGINVIT,NSE,94.07,-6.66,-10.34,15.96,10:55,"Volume 16.0x usual for this time (7,697,566 vs avg 1,807,964/day, NSE+BSE)",2
+2026-12-03 12:15,ALTIUSINVIT,BSE,172.0,-2.41,-1.15,0.22,12:00,Price -2.41% today (vs prev close),2
