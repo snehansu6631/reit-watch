@@ -142,3 +142,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-04 10:30,PGINVIT,NSE,91.39,-1.98,-13.28,15.74,10:30,Moved +2.47% since last alert at ₹89.19 (day change now -1.98%),2
 2026-12-04 10:40,INDIGRID,NSE,162.98,0.14,-4.61,3.33,10:40,"Volume 3.3x usual for this time (693,189 vs avg 916,669/day, NSE+BSE)",2
 2026-12-04 10:40,ALTIUSINVIT,BSE,169.0,-1.74,-2.87,11.10,10:24,"Volume 11.1x usual for this time (475,000 vs avg 230,000/day, BSE)",2
+2026-12-04 11:30,ENERGYINF,BSE,66.0,-1.71,-1.49,3.19,11:11,"Volume 3.2x usual for this time (675,000 vs avg 682,500/day, BSE)",2

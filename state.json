@@ -3,6 +3,7 @@
   "ALTIUSINVIT|vol": 11.098015596930457,
   "ANANTAM|vol": 7.1670277908769,
   "BAGMANE|vol": 7.945536580762433,
+  "ENERGYINF|vol": 3.193563038568779,
   "INDIGRID|vol": 3.3348885435965774,
   "PGINVIT|day": 91.39,
   "PGINVIT|vol": 22.29723791534789,
@@ -10,10 +11,6 @@
   "_date": "2026-12-04"
  },
  "monthly": {
-  "INDIGRID|month": {
-   "dir": "down",
-   "ref": 162.15
-  },
   "PGINVIT|month": {
    "dir": "down",
    "ref": 89.2
