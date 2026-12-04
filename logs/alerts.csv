@@ -145,3 +145,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-04 11:30,ENERGYINF,BSE,66.0,-1.71,-1.49,3.19,11:11,"Volume 3.2x usual for this time (675,000 vs avg 682,500/day, BSE)",2
 2026-12-04 13:45,NXT-INFRA,NSE,99.5,3.11,1.53,0.53,13:42,Price +3.11% today (vs prev close),2
 2026-12-04 15:10,NXT-INFRA,NSE,96.5,0.00,-1.53,0.47,15:08,Moved -3.02% since last alert at ₹99.50 (day change now +0.00%),2
+2026-12-04 15:15,NXT-INFRA,NSE,98.5,2.07,0.51,0.91,15:15,Moved +2.07% since last alert at ₹96.50 (day change now +2.07%),2
