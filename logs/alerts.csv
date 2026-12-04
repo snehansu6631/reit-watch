@@ -131,3 +131,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-04 09:20,PGINVIT,NSE,89.2,-4.33,-15.36,6.11,09:20,Price -4.33% today (vs prev close),2
 2026-12-04 09:20,PGINVIT,NSE,89.2,-4.33,-15.36,6.11,09:20,1-month move extended: -15.36% over ~1 month (-4.29% beyond last alert at ₹93.20),2
 2026-12-04 09:40,PGINVIT,NSE,91.4,-1.97,-13.27,21.29,09:40,Moved +2.47% since last alert at ₹89.20 (day change now -1.97%),2
+2026-12-04 09:50,PGINVIT,NSE,89.19,-4.34,-15.37,24.77,09:50,Moved -2.42% since last alert at ₹91.40 (day change now -4.34%),2
