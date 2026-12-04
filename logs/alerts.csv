@@ -134,3 +134,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-04 09:50,PGINVIT,NSE,89.19,-4.34,-15.37,24.77,09:50,Moved -2.42% since last alert at ₹91.40 (day change now -4.34%),2
 2026-12-04 10:00,PGINVIT,NSE,89.83,-3.66,-14.76,22.30,10:00,"Volume 22.3x usual for this time (7,141,867 vs avg 2,666,227/day, NSE+BSE)",2
 2026-12-04 10:00,ANANTAM,NSE,104.0,0.96,4.00,7.17,09:57,"Volume 7.2x usual for this time (60,774 vs avg 75,056/day, NSE+BSE)",2
+2026-12-04 10:05,BAGMANE,NSE,105.5,0.02,-0.29,3.70,10:04,"Volume 3.7x usual for this time (191,977 vs avg 389,058/day, NSE+BSE)",2
