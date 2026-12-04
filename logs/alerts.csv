@@ -136,3 +136,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-04 10:00,ANANTAM,NSE,104.0,0.96,4.00,7.17,09:57,"Volume 7.2x usual for this time (60,774 vs avg 75,056/day, NSE+BSE)",2
 2026-12-04 10:05,BAGMANE,NSE,105.5,0.02,-0.29,3.70,10:04,"Volume 3.7x usual for this time (191,977 vs avg 389,058/day, NSE+BSE)",2
 2026-12-04 10:10,BAGMANE,NSE,105.82,0.32,0.01,7.95,10:09,"Volume 7.9x usual for this time (452,975 vs avg 389,058/day, NSE+BSE)",2
+2026-12-04 10:20,INDIGRID,NSE,162.15,-0.37,-5.10,2.09,10:20,Price -5.10% over ~1 month,2

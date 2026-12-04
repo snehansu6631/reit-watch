@@ -7,6 +7,10 @@
   "_date": "2026-12-04"
  },
  "monthly": {
+  "INDIGRID|month": {
+   "dir": "down",
+   "ref": 162.15
+  },
   "PGINVIT|month": {
    "dir": "down",
    "ref": 89.2
