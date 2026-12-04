@@ -1,17 +1,12 @@
 {
  "daily": {
-  "ALTIUSINVIT|day": 168.0,
-  "ALTIUSINVIT|vol": 2.5647987332484963,
-  "BIRET|vol": 16.639136196853258,
-  "PGINVIT|day": 93.2,
-  "PGINVIT|vol": 15.963291711446729,
-  "SEITINVIT|vol": 50.63291139240506,
-  "_date": "2026-12-03"
+  "PGINVIT|day": 89.2,
+  "_date": "2026-12-04"
  },
  "monthly": {
   "PGINVIT|month": {
    "dir": "down",
-   "ref": 93.2
+   "ref": 89.2
   }
  },
  "volume_source": {
