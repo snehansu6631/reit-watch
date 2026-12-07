@@ -146,3 +146,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-04 13:45,NXT-INFRA,NSE,99.5,3.11,1.53,0.53,13:42,Price +3.11% today (vs prev close),2
 2026-12-04 15:10,NXT-INFRA,NSE,96.5,0.00,-1.53,0.47,15:08,Moved -3.02% since last alert at ₹99.50 (day change now +0.00%),2
 2026-12-04 15:15,NXT-INFRA,NSE,98.5,2.07,0.51,0.91,15:15,Moved +2.07% since last alert at ₹96.50 (day change now +2.07%),2
+2026-12-07 10:10,VERTIS,NSE,113.75,0.00,-1.52,11.83,10:08,"Volume 11.8x usual for this time (400,000 vs avg 235,000/day, NSE)",2
