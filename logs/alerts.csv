@@ -149,3 +149,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-07 10:10,VERTIS,NSE,113.75,0.00,-1.52,11.83,10:08,"Volume 11.8x usual for this time (400,000 vs avg 235,000/day, NSE)",2
 2026-12-07 10:25,KRT,NSE,111.35,-0.13,0.40,2.81,10:24,"Volume 2.8x usual for this time (1,065,326 vs avg 2,032,094/day, NSE+BSE)",2
 2026-12-07 10:35,NXT-INFRA,NSE,96.0,-2.14,-2.04,0.60,10:33,Price -2.14% today (vs prev close),2
+2026-12-07 11:15,RIIT,NSE,118.58,-0.05,-0.94,2.61,11:14,"Volume 2.6x usual for this time (349,988 vs avg 419,564/day, NSE+BSE)",2
