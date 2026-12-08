@@ -157,3 +157,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-08 10:50,NXT-INFRA,NSE,96.0,0.00,-2.04,4.82,10:50,"Volume 4.8x usual for this time (500,000 vs avg 408,750/day, NSE)",2
 2026-12-08 12:15,PSTITANIA,BSE,1067000.0,2.99,6.70,9.56,11:51,Price +2.99% today (vs prev close),2
 2026-12-08 12:15,PSTITANIA,BSE,1067000.0,2.99,6.70,9.56,11:51,Price +6.70% over ~1 month,2
+2026-12-08 13:00,INDIGRID,NSE,163.91,-0.12,-5.01,0.71,13:00,Price -5.01% over ~1 month,2
