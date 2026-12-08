@@ -3,12 +3,17 @@
   "MINDSPACE|vol": 16.234648849610164,
   "NXT-INFRA|vol": 4.8150692406956805,
   "PGINVIT|day": 95.68,
+  "PSTITANIA|day": 1067000.0,
   "_date": "2026-12-08"
  },
  "monthly": {
   "PGINVIT|month": {
    "dir": "down",
    "ref": 89.2
+  },
+  "PSTITANIA|month": {
+   "dir": "up",
+   "ref": 1067000.0
   }
  },
  "volume_source": {
