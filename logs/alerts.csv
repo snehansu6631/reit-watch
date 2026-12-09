@@ -162,3 +162,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-08 14:30,NXST,NSE,161.48,-0.04,0.24,6.27,14:30,"Volume 6.3x usual for this time (2,056,716 vs avg 390,253/day, NSE+BSE)",2
 2026-12-08 15:05,ALTIUSINVIT,BSE,173.29,0.17,1.64,5.58,14:49,"Volume 5.6x usual for this time (1,100,000 vs avg 221,250/day, BSE)",2
 2026-12-09 14:05,IRBINVIT,NSE,60.1,-0.32,-2.05,2.54,14:05,"Volume 2.5x usual for this time (2,188,908 vs avg 1,111,199/day, NSE+BSE)",2
+2026-12-09 14:10,ALTIUSINVIT,BSE,173.35,0.20,1.67,6.22,13:54,"Volume 6.2x usual for this time (1,025,000 vs avg 221,250/day, BSE)",2
