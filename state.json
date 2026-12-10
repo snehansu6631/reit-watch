@@ -1,14 +1,9 @@
 {
  "daily": {
-  "ALTIUSINVIT|vol": 6.217182878181631,
-  "IRBINVIT|vol": 2.539062965944597,
-  "_date": "2026-12-09"
+  "KRT|vol": 4.051507871362781,
+  "_date": "2026-12-10"
  },
  "monthly": {
-  "INDIGRID|month": {
-   "dir": "down",
-   "ref": 163.91
-  },
   "PGINVIT|month": {
    "dir": "down",
    "ref": 89.2
