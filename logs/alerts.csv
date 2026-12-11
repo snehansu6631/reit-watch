@@ -164,3 +164,7 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-09 14:05,IRBINVIT,NSE,60.1,-0.32,-2.05,2.54,14:05,"Volume 2.5x usual for this time (2,188,908 vs avg 1,111,199/day, NSE+BSE)",2
 2026-12-09 14:10,ALTIUSINVIT,BSE,173.35,0.20,1.67,6.22,13:54,"Volume 6.2x usual for this time (1,025,000 vs avg 221,250/day, BSE)",2
 2026-12-10 10:50,KRT,NSE,111.29,-0.54,-0.02,4.05,10:48,"Volume 4.1x usual for this time (2,375,286 vs avg 2,347,175/day, NSE+BSE)",2
+2026-12-11 10:00,NHIT,NSE,167.5,-1.41,-0.65,114.29,09:15,"Volume 114.3x usual for this time (3,000,000 vs avg 262,500/day, NSE+BSE)",2
+2026-12-11 10:00,NDRINVIT,NSE,145.0,-0.68,-4.51,10.31,09:49,"Volume 10.3x usual for this time (125,000 vs avg 121,250/day, NSE)",2
+2026-12-11 10:00,VERTIS,NSE,114.0,0.88,-0.87,5.22,09:56,"Volume 5.2x usual for this time (100,000 vs avg 173,750/day, NSE)",2
+2026-12-11 10:00,ENERGYINF,BSE,66.0,-0.59,-0.75,3.09,09:35,"Volume 3.1x usual for this time (225,000 vs avg 727,500/day, BSE)",2
