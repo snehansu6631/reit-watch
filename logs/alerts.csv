@@ -170,3 +170,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-14 11:20,SEITINVIT,NSE,116.5,-4.08,,0.65,11:18,Price -4.08% today (vs prev close),2
 2026-12-14 12:20,SEITINVIT,NSE,116.5,-4.08,,5.57,12:21,"Volume 5.6x usual for this time (650,000 vs avg 235,000/day, NSE)",2
 2026-12-15 10:30,BAGMANE,NSE,107.38,0.36,1.38,13.43,10:29,"Volume 13.4x usual for this time (1,130,634 vs avg 421,322/day, NSE+BSE)",2
+2026-12-15 10:50,BIRET,NSE,314.99,-0.21,-0.78,4.35,10:49,"Volume 4.3x usual for this time (595,924 vs avg 542,775/day, NSE+BSE)",2
