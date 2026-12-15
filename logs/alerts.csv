@@ -169,3 +169,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-11 11:30,VERTIS,NSE,114.0,0.88,-0.87,3.91,09:56,"Volume 3.9x usual for this time (75,000 vs avg 173,750/day, NSE)",2
 2026-12-14 11:20,SEITINVIT,NSE,116.5,-4.08,,0.65,11:18,Price -4.08% today (vs prev close),2
 2026-12-14 12:20,SEITINVIT,NSE,116.5,-4.08,,5.57,12:21,"Volume 5.6x usual for this time (650,000 vs avg 235,000/day, NSE)",2
+2026-12-15 10:30,BAGMANE,NSE,107.38,0.36,1.38,13.43,10:29,"Volume 13.4x usual for this time (1,130,634 vs avg 421,322/day, NSE+BSE)",2
