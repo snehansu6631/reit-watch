@@ -172,3 +172,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-15 10:30,BAGMANE,NSE,107.38,0.36,1.38,13.43,10:29,"Volume 13.4x usual for this time (1,130,634 vs avg 421,322/day, NSE+BSE)",2
 2026-12-15 10:50,BIRET,NSE,314.99,-0.21,-0.78,4.35,10:49,"Volume 4.3x usual for this time (595,924 vs avg 542,775/day, NSE+BSE)",2
 2026-12-15 12:25,ANANTAM,NSE,105.0,-0.42,2.47,6.07,12:23,"Volume 6.1x usual for this time (219,461 vs avg 72,057/day, NSE+BSE)",2
+2026-12-15 14:10,MINDSPACE,NSE,498.1,-0.20,-0.54,2.97,14:10,"Volume 3.0x usual for this time (509,973 vs avg 217,565/day, NSE+BSE)",2
