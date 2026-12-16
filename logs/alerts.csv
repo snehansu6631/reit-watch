@@ -174,3 +174,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-15 12:25,ANANTAM,NSE,105.0,-0.42,2.47,6.07,12:23,"Volume 6.1x usual for this time (219,461 vs avg 72,057/day, NSE+BSE)",2
 2026-12-15 14:10,MINDSPACE,NSE,498.1,-0.20,-0.54,2.97,14:10,"Volume 3.0x usual for this time (509,973 vs avg 217,565/day, NSE+BSE)",2
 2026-12-15 14:35,NXT-INFRA,NSE,95.99,-0.01,-1.55,3.44,14:34,"Volume 3.4x usual for this time (975,000 vs avg 332,500/day, NSE)",2
+2026-12-16 09:15,NXT-INFRA,NSE,95.99,,-9.44,,15:03,Price -9.44% over ~1 month,2

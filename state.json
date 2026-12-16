@@ -1,13 +1,12 @@
 {
  "daily": {
-  "ANANTAM|vol": 6.068689742166519,
-  "BAGMANE|vol": 13.429616293162972,
-  "BIRET|vol": 4.346861695378785,
-  "MINDSPACE|vol": 2.973947979250663,
-  "NXT-INFRA|vol": 3.4447576676772593,
-  "_date": "2026-12-15"
+  "_date": "2026-12-16"
  },
  "monthly": {
+  "NXT-INFRA|month": {
+   "dir": "down",
+   "ref": 95.99
+  },
   "PGINVIT|month": {
    "dir": "down",
    "ref": 89.2
