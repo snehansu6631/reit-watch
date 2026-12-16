@@ -176,3 +176,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-15 14:35,NXT-INFRA,NSE,95.99,-0.01,-1.55,3.44,14:34,"Volume 3.4x usual for this time (975,000 vs avg 332,500/day, NSE)",2
 2026-12-16 09:15,NXT-INFRA,NSE,95.99,,-9.44,,15:03,Price -9.44% over ~1 month,2
 2026-12-16 09:20,SEITINVIT,NSE,122.52,5.17,,17.76,09:17,Price +5.17% today (vs prev close),2
+2026-12-16 10:00,SEITINVIT,NSE,122.52,5.17,,14.21,09:42,"Volume 14.2x usual for this time (400,000 vs avg 281,579/day, NSE)",2
