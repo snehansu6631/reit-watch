@@ -184,3 +184,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-16 15:11,CAPINVIT,NSE,79.59,-0.26,-1.85,2.60,15:10,"Volume 2.6x usual for this time (1,031,252 vs avg 418,169/day, NSE+BSE)",2
 2026-12-17 10:00,IRBINVIT,NSE,60.33,0.03,-0.40,3.05,10:00,"Volume 3.1x usual for this time (323,774 vs avg 882,425/day, NSE+BSE)",2
 2026-12-17 10:00,CUBEINVIT,NSE,152.56,-0.47,-0.22,12.89,09:59,"Volume 12.9x usual for this time (551,836 vs avg 363,257/day, NSE+BSE)",2
+2026-12-17 10:10,ENERGYINF,BSE,65.6,-0.30,-1.15,2.75,09:51,"Volume 2.7x usual for this time (175,000 vs avg 637,500/day, BSE)",2
