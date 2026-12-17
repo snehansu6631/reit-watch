@@ -16,10 +16,6 @@
   "PGINVIT|month": {
    "dir": "down",
    "ref": 89.2
-  },
-  "PSTITANIA|month": {
-   "dir": "up",
-   "ref": 1067000.0
   }
  },
  "volume_source": {
