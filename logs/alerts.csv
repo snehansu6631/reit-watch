@@ -187,3 +187,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-17 10:10,ENERGYINF,BSE,65.6,-0.30,-1.15,2.75,09:51,"Volume 2.7x usual for this time (175,000 vs avg 637,500/day, BSE)",2
 2026-12-17 10:15,ENERGYINF,BSE,65.7,-0.15,-0.99,7.30,09:57,"Volume 7.3x usual for this time (525,000 vs avg 637,500/day, BSE)",2
 2026-12-17 10:55,NDRINVIT,NSE,145.0,-0.17,-4.61,7.29,10:53,"Volume 7.3x usual for this time (250,000 vs avg 130,000/day, NSE)",2
+2026-12-17 11:55,VERTIS,NSE,113.9,0.04,-2.23,2.53,11:53,"Volume 2.5x usual for this time (200,000 vs avg 187,500/day, NSE)",2
