@@ -194,3 +194,5 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-18 13:40,INDUSINVIT,NSE,130.5,0.01,0.09,2.60,13:41,"Volume 2.6x usual for this time (394,719 vs avg 214,313/day, NSE+BSE)",2
 2026-12-18 15:05,KRT,NSE,112.7,0.56,0.72,4.91,15:05,"Volume 4.9x usual for this time (10,413,428 vs avg 2,268,738/day, NSE+BSE)",2
 2026-12-18 15:10,BAGMANE,NSE,104.27,-3.11,-1.63,2.35,15:10,Price -3.11% today (vs prev close),2
+2026-12-18 15:15,KRT,NSE,111.92,-0.13,0.03,10.02,15:15,"Volume 10.0x usual for this time (21,862,183 vs avg 2,268,738/day, NSE+BSE)",2
+2026-12-18 15:15,BAGMANE,NSE,105.94,-1.56,-0.06,3.38,15:15,"Volume 3.4x usual for this time (1,608,252 vs avg 495,225/day, NSE+BSE)",2
