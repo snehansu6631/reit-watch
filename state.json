@@ -1,18 +1,9 @@
 {
  "daily": {
-  "CUBEINVIT|vol": 12.888564736291963,
-  "ENERGYINF|vol": 7.303670384196248,
-  "INTERISE|day": 107.0,
-  "IRBINVIT|vol": 3.054221058552406,
-  "NDRINVIT|vol": 14.671595790549496,
-  "VERTIS|vol": 2.5295109612141653,
-  "_date": "2026-12-17"
+  "SEITINVIT|vol": 6.288972409669428,
+  "_date": "2026-12-18"
  },
  "monthly": {
-  "NXT-INFRA|month": {
-   "dir": "down",
-   "ref": 95.99
-  },
   "PGINVIT|month": {
    "dir": "down",
    "ref": 89.2
