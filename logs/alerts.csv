@@ -198,3 +198,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-18 15:15,BAGMANE,NSE,105.94,-1.56,-0.06,3.38,15:15,"Volume 3.4x usual for this time (1,608,252 vs avg 495,225/day, NSE+BSE)",2
 2026-12-18 15:30,EMBASSY,NSE,423.5,-0.28,0.84,2.58,15:29,"Volume 2.6x usual for this time (1,498,923 vs avg 582,090/day, NSE+BSE)",2
 2026-12-21 10:50,NXST,NSE,161.8,-0.23,-0.60,2.61,10:49,"Volume 2.6x usual for this time (293,741 vs avg 444,704/day, NSE+BSE)",2
+2026-12-21 11:15,ENERGYINF,BSE,65.0,-0.32,-2.99,6.09,10:56,"Volume 6.1x usual for this time (975,000 vs avg 590,000/day, BSE)",2
