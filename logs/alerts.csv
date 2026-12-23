@@ -204,3 +204,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-22 11:35,RIIT,NSE,117.84,-0.19,-0.39,3.23,11:34,"Volume 3.2x usual for this time (539,385 vs avg 447,955/day, NSE+BSE)",2
 2026-12-23 12:55,NDRINVIT,NSE,146.0,0.69,-2.67,15.40,12:53,"Volume 15.4x usual for this time (1,775,000 vs avg 197,500/day, NSE)",2
 2026-12-23 14:45,CAPINVIT,NSE,82.2,3.42,4.82,0.89,14:45,Price +3.42% today (vs prev close),2
+2026-12-23 14:50,CAPINVIT,NSE,80.07,0.74,2.10,1.09,14:50,Moved -2.59% since last alert at ₹82.20 (day change now +0.74%),2
