@@ -212,3 +212,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-24 12:00,VERTIS,NSE,111.75,-2.36,-2.36,7.62,11:58,"Volume 7.6x usual for this time (425,000 vs avg 127,500/day, NSE)",2
 2026-12-24 14:25,NXST,NSE,164.09,2.07,1.55,1.13,14:25,Price +2.07% today (vs prev close),2
 2026-12-24 15:10,CUBEINVIT,NSE,155.01,0.09,1.49,2.61,15:10,"Volume 2.6x usual for this time (973,837 vs avg 392,374/day, NSE+BSE)",2
+2026-12-24 15:25,VERTIS,NSE,114.2,-0.22,-0.22,5.95,15:25,Moved +2.19% since last alert at ₹111.75 (day change now -0.22%),2
