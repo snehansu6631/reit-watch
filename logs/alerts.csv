@@ -215,3 +215,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-24 15:25,VERTIS,NSE,114.2,-0.22,-0.22,5.95,15:25,Moved +2.19% since last alert at ₹111.75 (day change now -0.22%),2
 2026-12-28 10:00,EMBASSY,NSE,424.89,-0.42,0.10,2.97,10:00,"Volume 3.0x usual for this time (232,324 vs avg 652,443/day, NSE+BSE)",2
 2026-12-28 10:00,CAPINVIT,NSE,80.34,-0.19,2.17,2.93,10:00,"Volume 2.9x usual for this time (133,119 vs avg 378,204/day, NSE+BSE)",2
+2026-12-28 10:10,BAGMANE,NSE,108.17,0.29,2.71,6.99,10:09,"Volume 7.0x usual for this time (656,210 vs avg 640,845/day, NSE+BSE)",2
