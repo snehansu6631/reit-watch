@@ -216,3 +216,5 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-28 10:00,EMBASSY,NSE,424.89,-0.42,0.10,2.97,10:00,"Volume 3.0x usual for this time (232,324 vs avg 652,443/day, NSE+BSE)",2
 2026-12-28 10:00,CAPINVIT,NSE,80.34,-0.19,2.17,2.93,10:00,"Volume 2.9x usual for this time (133,119 vs avg 378,204/day, NSE+BSE)",2
 2026-12-28 10:10,BAGMANE,NSE,108.17,0.29,2.71,6.99,10:09,"Volume 7.0x usual for this time (656,210 vs avg 640,845/day, NSE+BSE)",2
+2026-12-28 10:15,BIRET,NSE,317.75,0.09,-0.36,2.88,10:14,"Volume 2.9x usual for this time (345,139 vs avg 751,343/day, NSE+BSE)",2
+2026-12-28 10:15,BAGMANE,NSE,108.25,0.36,2.78,15.34,10:14,"Volume 15.3x usual for this time (1,570,813 vs avg 640,845/day, NSE+BSE)",2
