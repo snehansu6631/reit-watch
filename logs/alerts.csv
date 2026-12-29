@@ -228,3 +228,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-29 11:10,ENERGYINF,BSE,65.0,0.00,-1.93,2.88,10:52,"Volume 2.9x usual for this time (450,000 vs avg 597,500/day, BSE)",2
 2026-12-29 12:50,NXST,NSE,167.57,2.04,5.00,1.29,12:50,Price +2.04% today (vs prev close),2
 2026-12-29 12:50,NXST,NSE,167.57,2.04,5.00,1.29,12:50,Price +5.00% over ~1 month,2
+2026-12-29 13:20,IRBINVIT,NSE,59.9,-2.11,-1.01,0.83,13:20,Price -2.11% today (vs prev close),2
