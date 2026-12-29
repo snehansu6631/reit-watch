@@ -2,9 +2,14 @@
  "daily": {
   "ENERGYINF|vol": 2.8828864740661224,
   "NHIT|vol": 3.7899959420245466,
+  "NXST|day": 167.57,
   "_date": "2026-12-29"
  },
  "monthly": {
+  "NXST|month": {
+   "dir": "up",
+   "ref": 167.57
+  },
   "PGINVIT|month": {
    "dir": "down",
    "ref": 89.2
