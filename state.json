@@ -1,13 +1,9 @@
 {
  "daily": {
-  "NDRINVIT|day": 140.01,
+  "NDRINVIT|day": 143.5,
   "_date": "2026-12-30"
  },
  "monthly": {
-  "NDRINVIT|month": {
-   "dir": "down",
-   "ref": 134.01
-  },
   "NXST|month": {
    "dir": "up",
    "ref": 167.57
