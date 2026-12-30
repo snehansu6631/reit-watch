@@ -239,3 +239,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-30 09:50,NDRINVIT,NSE,143.5,-1.71,-3.04,2.18,09:50,Moved +2.49% since last alert at ₹140.01 (day change now -1.71%),2
 2026-12-30 10:00,ENERGYINF,BSE,65.0,0.02,-2.62,3.00,09:19,"Volume 3.0x usual for this time (175,000 vs avg 582,500/day, BSE)",2
 2026-12-30 10:05,NDRINVIT,NSE,142.06,-2.70,-4.01,2.96,10:05,"Volume 3.0x usual for this time (101,510 vs avg 256,250/day, NSE+BSE)",2
+2026-12-30 12:45,RIIT,NSE,117.5,0.26,-1.00,8.26,12:44,"Volume 8.3x usual for this time (1,711,683 vs avg 370,286/day, NSE+BSE)",2
