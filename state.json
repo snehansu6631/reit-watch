@@ -1,12 +1,7 @@
 {
  "daily": {
-  "ENERGYINF|vol": 2.8828864740661224,
-  "IRBINVIT|day": 59.9,
-  "NHIT|vol": 3.7899959420245466,
-  "NXST|day": 167.57,
-  "PGINVIT|day": 93.69,
-  "RIIT|vol": 2.5259941572129097,
-  "_date": "2026-12-29"
+  "NDRINVIT|day": 141.02,
+  "_date": "2026-12-30"
  },
  "monthly": {
   "NXST|month": {

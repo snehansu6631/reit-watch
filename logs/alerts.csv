@@ -231,3 +231,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-29 13:20,IRBINVIT,NSE,59.9,-2.11,-1.01,0.83,13:20,Price -2.11% today (vs prev close),2
 2026-12-29 13:35,PGINVIT,NSE,93.69,2.54,-9.38,0.63,13:35,Price +2.54% today (vs prev close),2
 2026-12-29 14:50,RIIT,NSE,117.5,-0.52,-0.63,2.53,14:47,"Volume 2.5x usual for this time (842,725 vs avg 375,850/day, NSE+BSE)",2
+2026-12-30 09:15,NDRINVIT,NSE,141.02,-3.41,-4.72,0.04,09:15,Price -3.41% today (vs prev close),2
