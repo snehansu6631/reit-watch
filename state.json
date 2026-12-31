@@ -1,16 +1,11 @@
 {
  "daily": {
-  "ANANTAM|vol": 3.079231379558606,
-  "ENERGYINF|vol": 3.004291845493562,
-  "NDRINVIT|day": 143.5,
-  "NDRINVIT|vol": 7.327691127894749,
-  "RIIT|vol": 8.257909102813391,
-  "_date": "2026-12-30"
+  "_date": "2026-12-31"
  },
  "monthly": {
-  "NXST|month": {
-   "dir": "up",
-   "ref": 167.57
+  "NDRINVIT|month": {
+   "dir": "down",
+   "ref": 140.27
   },
   "PGINVIT|month": {
    "dir": "down",
