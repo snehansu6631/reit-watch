@@ -7,13 +7,10 @@
   "NDRINVIT|vol": 2.6114160029314277,
   "NHIT|vol": 2.6672618612116223,
   "PSTITANIA|day": 1036000.0,
+  "SEITINVIT|day": 124.95,
   "_date": "2026-12-31"
  },
  "monthly": {
-  "NDRINVIT|month": {
-   "dir": "down",
-   "ref": 140.27
-  },
   "PGINVIT|month": {
    "dir": "down",
    "ref": 89.2
