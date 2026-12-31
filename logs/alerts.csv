@@ -244,3 +244,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-30 15:25,ANANTAM,NSE,105.0,-0.08,1.92,3.08,15:25,"Volume 3.1x usual for this time (182,516 vs avg 59,996/day, NSE+BSE)",2
 2026-12-31 09:15,NDRINVIT,NSE,140.27,-1.71,-6.95,0.08,09:15,Price -6.95% over ~1 month,2
 2026-12-31 09:40,ALTIUSINVIT,BSE,178.0,2.68,0.99,1.07,09:22,Price +2.68% today (vs prev close),2
+2026-12-31 10:00,EMBASSY,NSE,422.0,-0.61,-0.15,2.77,09:59,"Volume 2.8x usual for this time (174,471 vs avg 527,380/day, NSE+BSE)",2
