@@ -258,3 +258,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-31 15:30,CITIUSINVT,NSE,117.0,3.71,3.07,6.52,15:30,"Volume 6.5x usual for this time (210,492 vs avg 32,278/day, NSE+BSE)",2
 2027-01-01 09:15,NDRINVIT,NSE,142.55,-2.23,-5.75,23.70,09:15,Price -2.23% today (vs prev close),2
 2027-01-01 09:15,NDRINVIT,NSE,142.55,-2.23,-5.75,23.70,09:15,Price -5.75% over ~1 month,2
+2027-01-01 09:20,IRBINVIT,NSE,60.73,-2.02,-0.25,0.11,09:19,Price -2.02% today (vs prev close),2
