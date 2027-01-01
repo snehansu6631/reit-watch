@@ -1,24 +1,12 @@
 {
  "daily": {
-  "ALTIUSINVIT|day": 178.0,
-  "CAPINVIT|vol": 2.611160760357041,
-  "CITIUSINVT|day": 117.0,
-  "CITIUSINVT|vol": 6.521252189969283,
-  "CUBEINVIT|vol": 2.5145573432003654,
-  "EMBASSY|vol": 2.7691892834575107,
-  "INTERISE|day": 109.6,
-  "IRBINVIT|day": 61.99,
-  "IRBINVIT|vol": 3.416462778491837,
-  "NDRINVIT|vol": 2.6114160029314277,
-  "NHIT|vol": 2.6672618612116223,
-  "PSTITANIA|day": 1036000.0,
-  "SEITINVIT|day": 124.95,
-  "_date": "2026-12-31"
+  "NDRINVIT|day": 142.55,
+  "_date": "2027-01-01"
  },
  "monthly": {
-  "PGINVIT|month": {
+  "NDRINVIT|month": {
    "dir": "down",
-   "ref": 89.2
+   "ref": 142.55
   }
  },
  "volume_source": {

@@ -256,3 +256,5 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2026-12-31 15:25,CUBEINVIT,NSE,156.0,0.83,1.97,2.51,15:25,"Volume 2.5x usual for this time (1,120,919 vs avg 450,720/day, NSE+BSE)",2
 2026-12-31 15:30,CITIUSINVT,NSE,117.0,3.71,3.07,6.52,15:30,Price +3.71% today (vs prev close),2
 2026-12-31 15:30,CITIUSINVT,NSE,117.0,3.71,3.07,6.52,15:30,"Volume 6.5x usual for this time (210,492 vs avg 32,278/day, NSE+BSE)",2
+2027-01-01 09:15,NDRINVIT,NSE,142.55,-2.23,-5.75,23.70,09:15,Price -2.23% today (vs prev close),2
+2027-01-01 09:15,NDRINVIT,NSE,142.55,-2.23,-5.75,23.70,09:15,Price -5.75% over ~1 month,2
