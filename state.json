@@ -8,6 +8,10 @@
   "NDRINVIT|month": {
    "dir": "down",
    "ref": 142.55
+  },
+  "NXST|month": {
+   "dir": "up",
+   "ref": 168.34
   }
  },
  "volume_source": {

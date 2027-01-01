@@ -259,3 +259,4 @@ time_ist,symbol,exchange,price,day_pct,month_pct,rel_volume,data_time_ist,alert,
 2027-01-01 09:15,NDRINVIT,NSE,142.55,-2.23,-5.75,23.70,09:15,Price -2.23% today (vs prev close),2
 2027-01-01 09:15,NDRINVIT,NSE,142.55,-2.23,-5.75,23.70,09:15,Price -5.75% over ~1 month,2
 2027-01-01 09:20,IRBINVIT,NSE,60.73,-2.02,-0.25,0.11,09:19,Price -2.02% today (vs prev close),2
+2027-01-01 13:05,NXST,NSE,168.34,1.87,5.27,0.27,13:05,Price +5.27% over ~1 month,2
